@@ -1,0 +1,31 @@
+diff --git a/apps/harmony/entry/build-profile.json5 b/apps/harmony/entry/build-profile.json5
+new file mode 100644
+index 0000000..4cae967
+--- /dev/null
++++ b/apps/harmony/entry/build-profile.json5
+@@ -0,0 +1,25 @@
++{
++  "apiType": "stageMode",
++  "buildOption": {
++  },
++  "buildOptionSet": [
++    {
++      "name": "release",
++      "arkOptions": {
++        "obfuscation": {
++          "ruleOptions": {
++            "enable": false,
++            "files": [
++              "./obfuscation-rules.txt"
++            ]
++          }
++        }
++      }
++    },
++  ],
++  "targets": [
++    {
++      "name": "default"
++    }
++  ]
++}
